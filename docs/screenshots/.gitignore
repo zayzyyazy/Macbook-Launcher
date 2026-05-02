@@ -1,0 +1,6 @@
+# Portfolio images stay local until you intentionally force-add them.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif

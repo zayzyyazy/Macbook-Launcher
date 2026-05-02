@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 3,
+  "pac": {
+    "autoDetect": true,
+    "dataPath": null,
+    "macAppName": "Personal Action Cards"
+  },
+  "orbits": [
+    {
+      "id": "orbit-research",
+      "name": "Research Workspace",
+      "tagline": "Reading, sources, synthesizing notes",
+      "accentFrom": "rgba(236,173,255,1)",
+      "accentTo": "rgba(130,157,246,1)",
+      "scanNames": ["Research", "ResearchWorkspace", "Sources"],
+      "linkedFolder": null,
+      "pacIntegrationEnabled": true,
+      "pacLaneHints": ["research", "paper", "read"],
+      "resources": [
+        {
+          "id": "research-local-app",
+          "label": "Example local research .app",
+          "kind": "localApp",
+          "target": "~/Projects/Example/MyResearchApp.app",
+          "description": "Point at your bundle in Settings · disabled by default",
+          "enabled": false,
+          "openByDefault": false
+        },
+        {
+          "id": "research-folder",
+          "label": "Workspace folder",
+          "kind": "folder",
+          "target": "__ORBIT_FOLDER__",
+          "description": "Linked via scan or manual path",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "research-safari",
+          "label": "Safari",
+          "kind": "macApp",
+          "target": "Safari",
+          "enabled": true,
+          "openByDefault": true
+        },
+        {
+          "id": "research-notes",
+          "label": "Notes",
+          "kind": "macApp",
+          "target": "Notes",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "research-chatgpt",
+          "label": "ChatGPT",
+          "kind": "url",
+          "target": "https://chatgpt.com",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "research-scholar",
+          "label": "Google Scholar",
+          "kind": "url",
+          "target": "https://scholar.google.com",
+          "enabled": false,
+          "openByDefault": false
+        }
+      ]
+    },
+    {
+      "id": "orbit-study",
+      "name": "Study Workspace",
+      "tagline": "Courses, lectures, deep focus",
+      "accentFrom": "rgba(142,217,255,1)",
+      "accentTo": "rgba(108,133,246,1)",
+      "scanNames": ["Study", "Courses", "Uni"],
+      "linkedFolder": null,
+      "pacIntegrationEnabled": true,
+      "pacLaneHints": ["study", "uni", "course"],
+      "resources": [
+        {
+          "id": "study-local-app",
+          "label": "Example local study .app",
+          "kind": "localApp",
+          "target": "~/Projects/Example/MyStudyTool.app",
+          "enabled": false,
+          "openByDefault": false
+        },
+        {
+          "id": "study-folder",
+          "label": "Workspace folder",
+          "kind": "folder",
+          "target": "__ORBIT_FOLDER__",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "study-safari",
+          "label": "Safari",
+          "kind": "macApp",
+          "target": "Safari",
+          "enabled": true,
+          "openByDefault": true
+        },
+        {
+          "id": "study-notes",
+          "label": "Notes",
+          "kind": "macApp",
+          "target": "Notes",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "study-reminders",
+          "label": "Reminders",
+          "kind": "macApp",
+          "target": "Reminders",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "study-preview",
+          "label": "Preview",
+          "kind": "macApp",
+          "target": "Preview",
+          "enabled": false,
+          "openByDefault": false
+        }
+      ]
+    },
+    {
+      "id": "orbit-ai-building",
+      "name": "AI Building Workspace",
+      "tagline": "Building tools, agents, local apps",
+      "accentFrom": "rgba(165,243,208,1)",
+      "accentTo": "rgba(56,226,217,1)",
+      "scanNames": ["Development", "Build", "Ship"],
+      "linkedFolder": null,
+      "pacIntegrationEnabled": true,
+      "pacLaneHints": ["build", "ai", "ship", "code"],
+      "resources": [
+        {
+          "id": "ai-local-app",
+          "label": "Example local dev .app",
+          "kind": "localApp",
+          "target": "~/Projects/Example/MyLocalTool.app",
+          "enabled": false,
+          "openByDefault": false
+        },
+        {
+          "id": "ai-cursor",
+          "label": "Open linked folder in Cursor",
+          "kind": "cursor",
+          "target": "__ORBIT_FOLDER__",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "ai-projects",
+          "label": "Projects directory",
+          "kind": "folder",
+          "target": "~/Projects",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "ai-terminal",
+          "label": "Terminal",
+          "kind": "macApp",
+          "target": "Terminal",
+          "enabled": true,
+          "openByDefault": true
+        },
+        {
+          "id": "ai-chatgpt",
+          "label": "ChatGPT",
+          "kind": "url",
+          "target": "https://chatgpt.com",
+          "enabled": true,
+          "openByDefault": false
+        }
+      ]
+    },
+    {
+      "id": "orbit-writing",
+      "name": "Writing Workspace",
+      "tagline": "Longform, memos, essays",
+      "accentFrom": "rgba(255,214,189,1)",
+      "accentTo": "rgba(232,159,241,1)",
+      "scanNames": ["Writing"],
+      "linkedFolder": null,
+      "pacIntegrationEnabled": false,
+      "pacLaneHints": ["writing", "draft"],
+      "resources": [
+        {
+          "id": "writing-notes",
+          "label": "Notes",
+          "kind": "macApp",
+          "target": "Notes",
+          "enabled": true,
+          "openByDefault": true
+        },
+        {
+          "id": "writing-folder",
+          "label": "Workspace folder",
+          "kind": "folder",
+          "target": "__ORBIT_FOLDER__",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "writing-safari",
+          "label": "Safari",
+          "kind": "macApp",
+          "target": "Safari",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "writing-chatgpt",
+          "label": "ChatGPT",
+          "kind": "url",
+          "target": "https://chatgpt.com",
+          "enabled": true,
+          "openByDefault": false
+        }
+      ]
+    },
+    {
+      "id": "orbit-job-searching",
+      "name": "Job Searching Workspace",
+      "tagline": "Search, outreach, interview prep",
+      "accentFrom": "rgba(208,232,248,1)",
+      "accentTo": "rgba(110,158,232,1)",
+      "scanNames": ["Job", "Career"],
+      "linkedFolder": null,
+      "pacIntegrationEnabled": false,
+      "pacLaneHints": ["job", "career", "interview"],
+      "resources": [
+        {
+          "id": "job-safari",
+          "label": "Safari",
+          "kind": "macApp",
+          "target": "Safari",
+          "enabled": true,
+          "openByDefault": true
+        },
+        {
+          "id": "job-notes",
+          "label": "Notes",
+          "kind": "macApp",
+          "target": "Notes",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "job-reminders",
+          "label": "Reminders",
+          "kind": "macApp",
+          "target": "Reminders",
+          "enabled": true,
+          "openByDefault": false
+        },
+        {
+          "id": "job-folder",
+          "label": "Workspace folder",
+          "kind": "folder",
+          "target": "__ORBIT_FOLDER__",
+          "enabled": false,
+          "openByDefault": false
+        },
+        {
+          "id": "job-chatgpt",
+          "label": "ChatGPT",
+          "kind": "url",
+          "target": "https://chatgpt.com",
+          "enabled": true,
+          "openByDefault": false
+        }
+      ]
+    }
+  ]
+}
